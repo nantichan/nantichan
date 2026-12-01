@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nanticha Business</title>
+
+    <style>
+        body {
+            background-color: rgb(238, 243, 246);
+            font-family: Arial;
+            color: rgb(23, 33, 43);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 38px;
+        }
+
+        fieldset {
+            border: none;
+            width: 550px;
+            margin: auto;
+        }
+
+        legend {
+            text-align: center;
+            font-size: 18px;
+            color: rgb(80, 80, 80);
+        }
+
+        label {
+            display: inline-block;
+            width: 210px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 310px;
+            height: 30px;
+            border: 1px solid rgb(190, 190, 190);
+            padding: 5px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 325px;
+            height: 40px;
+            margin-left: 215px;
+            backgroung-color: rgb(181, 205, 210);
+            color: white;
+            border: none;
+        }
+
+        a {
+            color: rgb(92, 157, 167);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2><font color="orange">●</font> Nanticha Business</h2>
+
+    <h1>Create your Nanticha Business account</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Company details</legend>
+
+            <p>
+                <label for="company">Company name*</label>
+                <input type="text" id="company" name="company" required>
+            </p>
+
+            <p>
+                <label for="country">Country*</label>
+                <select id="country" name="country">
+                    <option>Thailand</option>
+                    <option>Japan</option>
+                    <option>United States</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>User details</legend>
+
+            <p>
+                <label for="firstname">First name*</label>
+                <input type="text" id="firstname" name="firstname" required>
+            </p>
+
+            <p>
+                <label for="email">Email*</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="language">Language*</label>
+                <select id="language" name="language">
+                    <option>English</option>
+                    <option>Thai</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="password">Password*</label>
+                <input type="password" id="password" name="password" required>
+            </p>
+
+            <p>
+                <label for="repassword">Retype password*</label>
+                <input type="password" id="repassword" name="repassword" required>
+            </p>
+
+            <p>
+                <button type="submit">Create account</button>
+            </p>
+
+        </fieldset>
+
+        <p align="center">
+            By creating your account<br>
+            you also agree to our
+            <a href="#">Terms & Conditions</a>
+        </p>
+        
+    </form>
+</body>
+</html>
